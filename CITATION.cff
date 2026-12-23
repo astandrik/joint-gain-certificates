@@ -17,3 +17,14 @@ keywords:
   - lifespan
   - reproducibility
   - Lean 4
+doi: "10.5281/zenodo.25573146"
+references:
+  - type: article
+    title: "Do gains in lifespan and mobility go together in worms?"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    doi: "10.83249/cm76-gp39"
+    url: "https://www.alphaxiv.org/abs/2612.worm-lifespan-mobility"
