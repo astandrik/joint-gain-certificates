@@ -1,0 +1,9 @@
+# Authorship, provenance and AI disclosure
+
+Anton Standrik posed the research question, directed the study, checked the proofs, results, code and figures, and takes responsibility for this work.
+
+OpenAI GPT-6 in Codex contributed to mathematical formulation, derivations, proofs, literature search, implementation, Lean formalization, numerical checks, plots, drafting, editing and preparation of this release. GPT-6.3 Astra in OpenResearch examined statements and drafts and contributed the continuous extremal example and a correction of the coordinate lift. A separate conversation with that model assessed the manuscript before seeing the computational materials. It contributed the interval interpretation, the penalty for prescribed lengths, checks of the signed thresholds, the connection with Wanchang Zhang's bilateral trade problem and suggestions for the uniqueness and strict chord arguments. The renewal characterization and additional numerical analyses were developed during revision. These are AI-assisted analyses and model reviews. They do not constitute independent human peer review.
+
+The empirical computations reanalyse published data. Neither an animal study nor a clinical trial was conducted for this release. Synthetic examples are checks of mathematical statements. The values plotted from the study come from the workbook identified in [DATA.md](DATA.md).
+
+The MIT license covers the original software, formalizations, accompanying documentation and original verification materials, to the extent rights subsist. The preprint, the upstream article, workbook, third-party software, fonts and external services remain subject to their own terms. This release includes no upstream workbook, article, external rendering module, AI transcripts, account settings or private research log. Figures can be regenerated with the public plotting script in the specified environment. General plotting guidance from OpenResearch informed their design.

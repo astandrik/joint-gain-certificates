@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite this release for the implementation and formalizations. Cite the companion preprint for the mathematical results."
+type: software
+title: "Joint gain certificates — software and Lean proofs for simultaneous gains under unknown matching"
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+version: "1.0.0"
+date-released: "2026-12-23"
+repository-code: "https://github.com/astandrik/joint-gain-certificates"
+license: MIT
+keywords:
+  - optimal transport
+  - partial identification
+  - probability
+  - lifespan
+  - reproducibility
+  - Lean 4

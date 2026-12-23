@@ -1,0 +1,3 @@
+subset,records,max_age,censored,positive_H,above_3,min_H_censored,max_H_censored
+all,2600,113,295,295,295,4,45
+worked,223,88,17,17,17,4,25

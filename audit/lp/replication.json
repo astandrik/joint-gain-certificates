@@ -1,0 +1,894 @@
+{
+ "cohorts": {
+  "4": [
+   835,
+   110
+  ],
+  "5": [
+   856,
+   85
+  ],
+  "6": [
+   909,
+   100
+  ]
+ },
+ "root": {
+  "m577 15|N2 15": "0",
+  "m577 15 carb|N2 15 carb": "0",
+  "e1368 15|N2 15": "0",
+  "e1368 15 carb|N2 15 carb": "0",
+  "e1370 15|N2 15": "0",
+  "e1370 15 carb|N2 15 carb": "0",
+  "N2 15 carb|N2 15": "0",
+  "m577 15 carb|m577 15": "0",
+  "e1368 15 carb|e1368 15": "0",
+  "e1370 15 carb|e1370 15": "0",
+  "m577 20|N2 20": "0",
+  "m577 20 carb|N2 20 carb": "0",
+  "e1368 20|N2 20": "0",
+  "e1368 20 carb|N2 20 carb": "0",
+  "e1370 20|N2 20": "83/2628",
+  "e1370 20 carb|N2 20 carb": "0",
+  "N2 20 carb|N2 20": "0",
+  "m577 20 carb|m577 20": "0",
+  "e1368 20 carb|e1368 20": "0",
+  "e1370 20 carb|e1370 20": "0",
+  "m577 25|N2 25": "0",
+  "m577 25 carb|N2 25 carb": "0",
+  "e1368 25|N2 25": "0",
+  "e1368 25 carb|N2 25 carb": "0",
+  "e1370 25|N2 25": "19307/137214",
+  "e1370 25 carb|N2 25 carb": "304/39123",
+  "N2 25 carb|N2 25": "0",
+  "m577 25 carb|m577 25": "0",
+  "e1368 25 carb|e1368 25": "0",
+  "e1370 25 carb|e1370 25": "0"
+ },
+ "sensitivity": [
+  [
+   3,
+   3,
+   0,
+   "19307/137214"
+  ],
+  [
+   3,
+   3,
+   4,
+   "359/84672"
+  ],
+  [
+   3,
+   3,
+   5,
+   "38503/133560"
+  ],
+  [
+   3,
+   3,
+   6,
+   "26063/199584"
+  ],
+  [
+   0,
+   0,
+   0,
+   "28723/117040"
+  ],
+  [
+   0,
+   0,
+   4,
+   "39407/342720"
+  ],
+  [
+   0,
+   0,
+   5,
+   "556849/1413720"
+  ],
+  [
+   0,
+   0,
+   6,
+   "18463/80850"
+  ],
+  [
+   3,
+   0,
+   0,
+   "155647/686070"
+  ],
+  [
+   3,
+   0,
+   4,
+   "8641/89460"
+  ],
+  [
+   3,
+   0,
+   5,
+   "130751/346500"
+  ],
+  [
+   3,
+   0,
+   6,
+   "33589/161700"
+  ],
+  [
+   3,
+   6,
+   0,
+   "60211/1081080"
+  ],
+  [
+   3,
+   6,
+   4,
+   "0"
+  ],
+  [
+   3,
+   6,
+   5,
+   "685/3416"
+  ],
+  [
+   3,
+   6,
+   6,
+   "14831/291060"
+  ]
+ ],
+ "trials": [
+  {
+   "test": "m577 15",
+   "control": "N2 15",
+   "trial": "4",
+   "net": "-6739/396",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15",
+   "control": "N2 15",
+   "trial": "5",
+   "net": "-6907/420",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15",
+   "control": "N2 15",
+   "trial": "6",
+   "net": "-311/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15 carb",
+   "control": "N2 15 carb",
+   "trial": "4",
+   "net": "-71/3",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15 carb",
+   "control": "N2 15 carb",
+   "trial": "5",
+   "net": "-211/18",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15 carb",
+   "control": "N2 15 carb",
+   "trial": "6",
+   "net": "-731/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1368 15",
+   "control": "N2 15",
+   "trial": "4",
+   "net": "-131/12",
+   "days": "1/9",
+   "integral": "1/9"
+  },
+  {
+   "test": "e1368 15",
+   "control": "N2 15",
+   "trial": "5",
+   "net": "-589/42",
+   "days": "64/105",
+   "integral": "3/10"
+  },
+  {
+   "test": "e1368 15",
+   "control": "N2 15",
+   "trial": "6",
+   "net": "-56/9",
+   "days": "17/18",
+   "integral": "1/3"
+  },
+  {
+   "test": "e1368 15 carb",
+   "control": "N2 15 carb",
+   "trial": "4",
+   "net": "-793/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1368 15 carb",
+   "control": "N2 15 carb",
+   "trial": "5",
+   "net": "-79/18",
+   "days": "2",
+   "integral": "1"
+  },
+  {
+   "test": "e1368 15 carb",
+   "control": "N2 15 carb",
+   "trial": "6",
+   "net": "-527/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1370 15",
+   "control": "N2 15",
+   "trial": "4",
+   "net": "-299/18",
+   "days": "1/6",
+   "integral": "1/12"
+  },
+  {
+   "test": "e1370 15",
+   "control": "N2 15",
+   "trial": "5",
+   "net": "-173/14",
+   "days": "647/420",
+   "integral": "43/60"
+  },
+  {
+   "test": "e1370 15",
+   "control": "N2 15",
+   "trial": "6",
+   "net": "-367/36",
+   "days": "1/36",
+   "integral": "1/36"
+  },
+  {
+   "test": "e1370 15 carb",
+   "control": "N2 15 carb",
+   "trial": "4",
+   "net": "-22",
+   "days": "1/4",
+   "integral": "1/6"
+  },
+  {
+   "test": "e1370 15 carb",
+   "control": "N2 15 carb",
+   "trial": "5",
+   "net": "-53/6",
+   "days": "1/12",
+   "integral": "1/12"
+  },
+  {
+   "test": "e1370 15 carb",
+   "control": "N2 15 carb",
+   "trial": "6",
+   "net": "-119/9",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "N2 15 carb",
+   "control": "N2 15",
+   "trial": "4",
+   "net": "-641/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "N2 15 carb",
+   "control": "N2 15",
+   "trial": "5",
+   "net": "-4325/252",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "N2 15 carb",
+   "control": "N2 15",
+   "trial": "6",
+   "net": "-125/12",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15 carb",
+   "control": "m577 15",
+   "trial": "4",
+   "net": "-757/44",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15 carb",
+   "control": "m577 15",
+   "trial": "5",
+   "net": "-83/12",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 15 carb",
+   "control": "m577 15",
+   "trial": "6",
+   "net": "-119/12",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1368 15 carb",
+   "control": "e1368 15",
+   "trial": "4",
+   "net": "-803/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1368 15 carb",
+   "control": "e1368 15",
+   "trial": "5",
+   "net": "-217/36",
+   "days": "23/36",
+   "integral": "2/9"
+  },
+  {
+   "test": "e1368 15 carb",
+   "control": "e1368 15",
+   "trial": "6",
+   "net": "-431/18",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1370 15 carb",
+   "control": "e1370 15",
+   "trial": "4",
+   "net": "-77/6",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1370 15 carb",
+   "control": "e1370 15",
+   "trial": "5",
+   "net": "-547/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1370 15 carb",
+   "control": "e1370 15",
+   "trial": "6",
+   "net": "-151/6",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 20",
+   "control": "N2 20",
+   "trial": "4",
+   "net": "-806/99",
+   "days": "391/198",
+   "integral": "415/396"
+  },
+  {
+   "test": "m577 20",
+   "control": "N2 20",
+   "trial": "5",
+   "net": "-127/12",
+   "days": "1/6",
+   "integral": "1/9"
+  },
+  {
+   "test": "m577 20",
+   "control": "N2 20",
+   "trial": "6",
+   "net": "-109/36",
+   "days": "1/36",
+   "integral": "1/36"
+  },
+  {
+   "test": "m577 20 carb",
+   "control": "N2 20 carb",
+   "trial": "4",
+   "net": "-85/12",
+   "days": "37/9",
+   "integral": "13/6"
+  },
+  {
+   "test": "m577 20 carb",
+   "control": "N2 20 carb",
+   "trial": "5",
+   "net": "-7",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 20 carb",
+   "control": "N2 20 carb",
+   "trial": "6",
+   "net": "-17/2",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1368 20",
+   "control": "N2 20",
+   "trial": "4",
+   "net": "-1016/153",
+   "days": "598/153",
+   "integral": "1147/612"
+  },
+  {
+   "test": "e1368 20",
+   "control": "N2 20",
+   "trial": "5",
+   "net": "-83/12",
+   "days": "23/12",
+   "integral": "7/9"
+  },
+  {
+   "test": "e1368 20",
+   "control": "N2 20",
+   "trial": "6",
+   "net": "11/12",
+   "days": "43/12",
+   "integral": "7/4"
+  },
+  {
+   "test": "e1368 20 carb",
+   "control": "N2 20 carb",
+   "trial": "4",
+   "net": "-1205/102",
+   "days": "1993/612",
+   "integral": "1361/612"
+  },
+  {
+   "test": "e1368 20 carb",
+   "control": "N2 20 carb",
+   "trial": "5",
+   "net": "-25/9",
+   "days": "10/3",
+   "integral": "5/3"
+  },
+  {
+   "test": "e1368 20 carb",
+   "control": "N2 20 carb",
+   "trial": "6",
+   "net": "-119/36",
+   "days": "73/36",
+   "integral": "37/36"
+  },
+  {
+   "test": "e1370 20",
+   "control": "N2 20",
+   "trial": "4",
+   "net": "163/36",
+   "days": "112/9",
+   "integral": "145/18"
+  },
+  {
+   "test": "e1370 20",
+   "control": "N2 20",
+   "trial": "5",
+   "net": "-56/9",
+   "days": "109/36",
+   "integral": "5/3"
+  },
+  {
+   "test": "e1370 20",
+   "control": "N2 20",
+   "trial": "6",
+   "net": "151/36",
+   "days": "157/36",
+   "integral": "7/3"
+  },
+  {
+   "test": "e1370 20 carb",
+   "control": "N2 20 carb",
+   "trial": "4",
+   "net": "-43/210",
+   "days": "3839/420",
+   "integral": "652/105"
+  },
+  {
+   "test": "e1370 20 carb",
+   "control": "N2 20 carb",
+   "trial": "5",
+   "net": "-10/3",
+   "days": "4/3",
+   "integral": "2/3"
+  },
+  {
+   "test": "e1370 20 carb",
+   "control": "N2 20 carb",
+   "trial": "6",
+   "net": "-73/12",
+   "days": "19/36",
+   "integral": "5/18"
+  },
+  {
+   "test": "N2 20 carb",
+   "control": "N2 20",
+   "trial": "4",
+   "net": "-599/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "N2 20 carb",
+   "control": "N2 20",
+   "trial": "5",
+   "net": "-71/6",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "N2 20 carb",
+   "control": "N2 20",
+   "trial": "6",
+   "net": "-17/36",
+   "days": "11/18",
+   "integral": "1/2"
+  },
+  {
+   "test": "m577 20 carb",
+   "control": "m577 20",
+   "trial": "4",
+   "net": "-1891/66",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 20 carb",
+   "control": "m577 20",
+   "trial": "5",
+   "net": "-913/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 20 carb",
+   "control": "m577 20",
+   "trial": "6",
+   "net": "-529/36",
+   "days": "1/36",
+   "integral": "1/36"
+  },
+  {
+   "test": "e1368 20 carb",
+   "control": "e1368 20",
+   "trial": "4",
+   "net": "-617/17",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1368 20 carb",
+   "control": "e1368 20",
+   "trial": "5",
+   "net": "-63/4",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1368 20 carb",
+   "control": "e1368 20",
+   "trial": "6",
+   "net": "-401/18",
+   "days": "1/9",
+   "integral": "1/18"
+  },
+  {
+   "test": "e1370 20 carb",
+   "control": "e1370 20",
+   "trial": "4",
+   "net": "-20009/630",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1370 20 carb",
+   "control": "e1370 20",
+   "trial": "5",
+   "net": "-206/9",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1370 20 carb",
+   "control": "e1370 20",
+   "trial": "6",
+   "net": "-49/4",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 25",
+   "control": "N2 25",
+   "trial": "4",
+   "net": "1434/595",
+   "days": "4629/595",
+   "integral": "3762/595"
+  },
+  {
+   "test": "m577 25",
+   "control": "N2 25",
+   "trial": "5",
+   "net": "-12997/1260",
+   "days": "787/420",
+   "integral": "412/315"
+  },
+  {
+   "test": "m577 25",
+   "control": "N2 25",
+   "trial": "6",
+   "net": "-7477/846",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 25 carb",
+   "control": "N2 25 carb",
+   "trial": "4",
+   "net": "2053/217",
+   "days": "14044/1085",
+   "integral": "315/31"
+  },
+  {
+   "test": "m577 25 carb",
+   "control": "N2 25 carb",
+   "trial": "5",
+   "net": "-239/45",
+   "days": "91/45",
+   "integral": "29/20"
+  },
+  {
+   "test": "m577 25 carb",
+   "control": "N2 25 carb",
+   "trial": "6",
+   "net": "-53/12",
+   "days": "13/9",
+   "integral": "7/9"
+  },
+  {
+   "test": "e1368 25",
+   "control": "N2 25",
+   "trial": "4",
+   "net": "-2869/630",
+   "days": "359/140",
+   "integral": "55/28"
+  },
+  {
+   "test": "e1368 25",
+   "control": "N2 25",
+   "trial": "5",
+   "net": "-3818/315",
+   "days": "1579/1260",
+   "integral": "719/630"
+  },
+  {
+   "test": "e1368 25",
+   "control": "N2 25",
+   "trial": "6",
+   "net": "-23/4",
+   "days": "7/24",
+   "integral": "5/24"
+  },
+  {
+   "test": "e1368 25 carb",
+   "control": "N2 25 carb",
+   "trial": "4",
+   "net": "2209/1260",
+   "days": "89/15",
+   "integral": "5293/1260"
+  },
+  {
+   "test": "e1368 25 carb",
+   "control": "N2 25 carb",
+   "trial": "5",
+   "net": "-1/12",
+   "days": "37/12",
+   "integral": "16/9"
+  },
+  {
+   "test": "e1368 25 carb",
+   "control": "N2 25 carb",
+   "trial": "6",
+   "net": "-17/4",
+   "days": "41/12",
+   "integral": "23/9"
+  },
+  {
+   "test": "e1370 25",
+   "control": "N2 25",
+   "trial": "4",
+   "net": "6357/385",
+   "days": "701/35",
+   "integral": "3517/231"
+  },
+  {
+   "test": "e1370 25",
+   "control": "N2 25",
+   "trial": "5",
+   "net": "-1445/252",
+   "days": "5933/1260",
+   "integral": "835/252"
+  },
+  {
+   "test": "e1370 25",
+   "control": "N2 25",
+   "trial": "6",
+   "net": "877/144",
+   "days": "149/16",
+   "integral": "841/144"
+  },
+  {
+   "test": "e1370 25 carb",
+   "control": "N2 25 carb",
+   "trial": "4",
+   "net": "66/7",
+   "days": "223/15",
+   "integral": "418/35"
+  },
+  {
+   "test": "e1370 25 carb",
+   "control": "N2 25 carb",
+   "trial": "5",
+   "net": "-11/3",
+   "days": "2",
+   "integral": "47/36"
+  },
+  {
+   "test": "e1370 25 carb",
+   "control": "N2 25 carb",
+   "trial": "6",
+   "net": "-1019/207",
+   "days": "1175/276",
+   "integral": "1043/276"
+  },
+  {
+   "test": "N2 25 carb",
+   "control": "N2 25",
+   "trial": "4",
+   "net": "-309/35",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "N2 25 carb",
+   "control": "N2 25",
+   "trial": "5",
+   "net": "-13553/1260",
+   "days": "2047/1260",
+   "integral": "374/315"
+  },
+  {
+   "test": "N2 25 carb",
+   "control": "N2 25",
+   "trial": "6",
+   "net": "-319/36",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "m577 25 carb",
+   "control": "m577 25",
+   "trial": "4",
+   "net": "-6425/1054",
+   "days": "1038/527",
+   "integral": "777/527"
+  },
+  {
+   "test": "m577 25 carb",
+   "control": "m577 25",
+   "trial": "5",
+   "net": "-1147/60",
+   "days": "49/180",
+   "integral": "2/9"
+  },
+  {
+   "test": "m577 25 carb",
+   "control": "m577 25",
+   "trial": "6",
+   "net": "-7283/564",
+   "days": "2377/1692",
+   "integral": "761/564"
+  },
+  {
+   "test": "e1368 25 carb",
+   "control": "e1368 25",
+   "trial": "4",
+   "net": "-46/9",
+   "days": "17/6",
+   "integral": "25/12"
+  },
+  {
+   "test": "e1368 25 carb",
+   "control": "e1368 25",
+   "trial": "5",
+   "net": "-131/9",
+   "days": "65/18",
+   "integral": "53/18"
+  },
+  {
+   "test": "e1368 25 carb",
+   "control": "e1368 25",
+   "trial": "6",
+   "net": "-1117/72",
+   "days": "43/72",
+   "integral": "25/48"
+  },
+  {
+   "test": "e1370 25 carb",
+   "control": "e1370 25",
+   "trial": "4",
+   "net": "-3391/165",
+   "days": "0",
+   "integral": "0"
+  },
+  {
+   "test": "e1370 25 carb",
+   "control": "e1370 25",
+   "trial": "5",
+   "net": "-118/9",
+   "days": "1/6",
+   "integral": "1/6"
+  },
+  {
+   "test": "e1370 25 carb",
+   "control": "e1370 25",
+   "trial": "6",
+   "net": "-35741/1104",
+   "days": "0",
+   "integral": "0"
+  }
+ ],
+ "prefix": [
+  [
+   0,
+   "325847/27720",
+   "40407/6160",
+   "10529/62040"
+  ],
+  [
+   4,
+   "12773/1680",
+   "323/224",
+   "1303/35784"
+  ],
+  [
+   5,
+   "830537/55440",
+   "1351909/110880",
+   "455537/1413720"
+  ],
+  [
+   6,
+   "175759/13860",
+   "83773/13860",
+   "20387/136620"
+  ]
+ ]
+}

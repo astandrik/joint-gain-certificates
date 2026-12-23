@@ -1,0 +1,60 @@
+{
+  "version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "axioms": {
+    "placement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "integerChain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gridUpper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prescription": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "wrong_diagnostics_rejected": 20,
+  "inputs": {
+    "Segments.lean": "9b0fffc4fbc0c8066941d1431cdb6cf0be25bea92d3fe98ad80c7796f9d29cc5",
+    "Compression.lean": "a4d2105d3c0f7792f7d9d925be91280afc3288c71babdc798207afa7231e9ce8",
+    "Audit.lean": "236148faa7fdf3252caf584ac681159f96ddf8f104603a120900e43fea56af35"
+  },
+  "negative": [
+    [
+      "Stronger",
+      "ed70ba8f099faa44c330f030cf4a1441ee1d4cd6857d4c6378e90c0e07257b59",
+      "931e4efaeb8927b9915d254d29b230069c2cce70359f4b05e40ea4b4cedf5486"
+    ],
+    [
+      "Premise",
+      "4732fc964ce3a081dd31f659b82ab90ffb165bf4e7473e242c879fae3299d0cb",
+      "1fa294ae5c34743bb830fd94a92ca5e3cbeffc33829f7e1747b44e47ae6bf292"
+    ],
+    [
+      "Window",
+      "d273c8f6d12b7b2bf7bc0cc8c92cd0fb75804d5e9dca71f61f067c3a731b7cde",
+      "80dc24e564df845ec7cfc68cfdc58e32e5a8fbe476afbabb6bbc85faafca3996"
+    ],
+    [
+      "Grid",
+      "8d13b663613e1512abe2e1b31bf01ccf7d6e52fb3168c3259d32dfcf56bf1cf9",
+      "d90ae8c270b302f720b9a1a71cf33e4ab3c224f60012c4fbc657e347f0d40fa1"
+    ],
+    [
+      "Lengths",
+      "fc8c6ff1715b8e022c256b106c7780dc5fb5a77a1476aed8396039dfc9043b56",
+      "1044e2bbd3f30fbb6012b3cf93336c6faeb63f890864e49cd7d1b1d512e509a8"
+    ]
+  ],
+  "replayed": [
+    "Segments",
+    "Compression",
+    "Audit"
+  ]
+}

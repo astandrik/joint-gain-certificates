@@ -1,0 +1,1 @@
+{"finite": 28983, "observed": 88, "outside": {"best_endpoints_over_15": [4, 10, 10, 14], "evaluated": 3876, "two_segments": "29/60", "value": "3/4"}, "strict": {"full": "4/3", "original": "1", "scalar": "2/3", "tight_permutations": 3}, "uniform": 489, "upper_days": {"1": "171/4", "3": "808/25", "5": "2791/100"}}
