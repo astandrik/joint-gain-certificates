@@ -1,6 +1,6 @@
-# Joint gain certificates
+# Joint gain certificates for lifespan and mobility in worms
 
-How much improvement in several outcomes is guaranteed when the matching between groups is unknown? This repository accompanies Anton Standrik's preprint *Sharp bounds for simultaneous gains under unknown matching*.
+How much improvement in several outcomes is guaranteed when the matching between groups is unknown? This repository accompanies Anton Standrik's preprint *Do gains in lifespan and mobility go together in worms?*
 
 A record stays intact. A record in the other group may be matched to it in any way compatible with the two empirical laws, including splitting statistical weight. We score a pair by its smallest coordinate gain. The primary cost caps the positive part of this gain. A separate signed calculation retains losses.
 

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Cite this release for the implementation and formalizations. Cite the companion preprint for the mathematical results."
 type: software
-title: "Joint gain certificates — software and Lean proofs for simultaneous gains under unknown matching"
+title: "Joint gain certificates for lifespan and mobility in worms — software and Lean proofs"
 authors:
   - family-names: Standrik
     given-names: Anton
